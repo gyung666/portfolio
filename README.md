@@ -1,8 +1,9 @@
-# 최규용 게임 포트폴리오
+# 최규용 포트폴리오
 
-Unity · C# 클라이언트 개발 포트폴리오 (GitHub Pages).
+GitHub Pages 사이트. 첫 화면(/)은 NC AI K-뉴딜 지원용 덱, 개발 포트폴리오는 /dev.html입니다.
 
-- 사이트: https://gyung666.github.io/portfolio/
+- 지원 덱(첫 화면): https://gyung666.github.io/portfolio/
+- 게임 개발 포트폴리오: https://gyung666.github.io/portfolio/dev.html
 - 프로젝트 요약: https://gyung666.github.io/portfolio/game-projects.html
 - 게임 기획 포트폴리오: https://gyung666.github.io/portfolio/game-design.html
 - 3D 팩맨 플레이: https://dangmu.itch.io/3d-pacman
